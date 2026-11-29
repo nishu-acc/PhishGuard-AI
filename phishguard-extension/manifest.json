@@ -1,0 +1,48 @@
+{
+  "manifest_version": 3,
+  "name": "PhishGuard AI - Phishing Detector",
+  "version": "4.0.0",
+  "description": "Next-gen AI phishing detector with real-time link X-ray, form submission guardian, live DOM security audit, and email scanning.",
+  "permissions": ["activeTab", "tabs", "storage", "notifications", "contextMenus"],
+  "host_permissions": [
+    "http://localhost:5000/*",
+    "https://mail.google.com/*",
+    "https://outlook.live.com/*",
+    "https://outlook.office.com/*",
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://mail.google.com/*",
+        "https://outlook.live.com/*",
+        "https://outlook.office.com/*"
+      ],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": ["<all_urls>"],
+      "js": ["page_scanner.js"],
+      "css": ["page_scanner.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
