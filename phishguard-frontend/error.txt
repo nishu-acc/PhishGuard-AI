@@ -1,0 +1,27 @@
+[36mvite v5.4.21 [32mbuilding for production...[36m[39m
+transforming...
+[32m✓[39m 17 modules transformed.
+[31mx[39m Build failed in 2.20s
+[31merror during build:
+[31m[vite:esbuild] Transform failed with 1 error:
+D:/mini_proj_4thsem/phishguard-frontend/src/components/Analyzer/EmailAnalyzer.jsx:47:96: ERROR: Syntax error "`"[31m
+file: [36mD:/mini_proj_4thsem/phishguard-frontend/src/components/Analyzer/EmailAnalyzer.jsx:47:96[31m
+[33m
+[33mSyntax error "`"[33m
+45 |              </span>
+46 |              <div className="flex-1 h-1.5 bg-slate-800 rounded-full overflow-hidden shrink-0">
+47 |                  <div className={`h-full ${color} transition-all duration-300`} style={{ width: \`\${score}%\` }} />
+   |                                                                                                  ^
+48 |              </div>
+49 |              <span className={`font-mono-code font-bold text-xs \${color.replace('bg-', 'text-')} shrink-0`}>
+[31m
+    at failureErrorWithLog (D:\mini_proj_4thsem\phishguard-frontend\node_modules\esbuild\lib\main.js:1472:15)
+    at D:\mini_proj_4thsem\phishguard-frontend\node_modules\esbuild\lib\main.js:755:50
+    at responseCallbacks.<computed> (D:\mini_proj_4thsem\phishguard-frontend\node_modules\esbuild\lib\main.js:622:9)
+    at handleIncomingPacket (D:\mini_proj_4thsem\phishguard-frontend\node_modules\esbuild\lib\main.js:677:12)
+    at Socket.readFromStdout (D:\mini_proj_4thsem\phishguard-frontend\node_modules\esbuild\lib\main.js:600:7)
+    at Socket.emit (node:events:508:28)
+    at addChunk (node:internal/streams/readable:559:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+    at Readable.push (node:internal/streams/readable:390:5)
+    at Pipe.onStreamRead (node:internal/stream_base_commons:189:23)[39m
