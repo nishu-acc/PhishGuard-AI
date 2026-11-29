@@ -1,0 +1,13 @@
+  Loaded data/raw\master_dataset.csv: 0 rows
+  Loaded data/raw\SetFit_enron_spam.csv: 0 rows
+
+Total: 0 rows | Phishing: 0 | Legit: 0
+Traceback (most recent call last):
+  File "D:\mini_proj_4thsem\phishguard-backend\train\train_sklearn.py", line 52, in <module>
+    minority = resample(minority, replace=False, n_samples=len(majority), random_state=42)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SANATH KUMAR P S\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\_param_validation.py", line 203, in wrapper
+    validate_parameter_constraints(
+  File "C:\Users\SANATH KUMAR P S\AppData\Local\Programs\Python\Python311\Lib\site-packages\sklearn\utils\_param_validation.py", line 95, in validate_parameter_constraints
+    raise InvalidParameterError(
+sklearn.utils._param_validation.InvalidParameterError: The 'n_samples' parameter of resample must be an int in the range [1, inf) or None. Got 0 instead.
